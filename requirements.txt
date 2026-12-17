@@ -1,0 +1,6 @@
+# Dependencies for the projects that use third-party packages.
+# ARP-Guard, TCP-Scanner, MD5-BruteForce and Password-Cracking otherwise
+# rely only on the Python standard library.
+
+scapy>=2.5        # ARP-Guard: packet sniffing
+pycryptodome>=3.20 # Hybrid-Encryption: AES + RSA

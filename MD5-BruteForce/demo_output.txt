@@ -1,0 +1,14 @@
+No hash/salt given, running the demo.
+
+Target built from 'password' + salt 'Xy' -> b12df2bf7a9f6774c10304b72cf57e6c
+[FOUND] hash b12df2bf7a9f6774c10304b72cf57e6c (salt 'Xy') = 'password'
+
+Target built from 'letmein' + salt '9z' -> d502768c8892e41ca6dc8e36b9b7cdc0
+[FOUND] hash d502768c8892e41ca6dc8e36b9b7cdc0 (salt '9z') = 'letmein'
+
+Target built from 'dragon' + salt 'Ab' -> f4ace1640e5bde34f5ac5e31a90dd109
+[FOUND] hash f4ace1640e5bde34f5ac5e31a90dd109 (salt 'Ab') = 'dragon'
+
+Target built from 'Tr0ub4dor&3' + salt 'Qw' -> 681f423665170d86d608a511c89f0883
+[NOT FOUND] hash 681f423665170d86d608a511c89f0883 (salt 'Qw') is not in the dictionary
+

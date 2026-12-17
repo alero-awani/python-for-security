@@ -1,0 +1,22 @@
+test_keys_and_values_are_strings_in_a_list (test_arp_guard.TestCacheUpdate) ... ok
+test_new_ip_creates_entry_with_a_list (test_arp_guard.TestCacheUpdate) ... ok
+test_same_ip_same_mac_twice_no_warning_no_duplicate (test_arp_guard.TestCacheUpdate) ... ok
+test_several_devices_no_warning (test_arp_guard.TestCacheUpdate) ... ok
+test_arp_is_at_reply_is_processed (test_arp_guard.TestPacketFiltering) ... ok
+test_arp_who_has_request_is_ignored (test_arp_guard.TestPacketFiltering) ... ok
+test_arp_without_ethernet_layer_is_processed (test_arp_guard.TestPacketFiltering) ... ok
+test_non_arp_tcp_packet_is_ignored (test_arp_guard.TestPacketFiltering) ... ok
+test_non_arp_udp_packet_is_ignored (test_arp_guard.TestPacketFiltering) ... ok
+test_packet_parsed_from_raw_bytes (test_arp_guard.TestPacketFiltering) ... ok
+test_importing_does_not_start_sniffing (test_arp_guard.TestSniffSetup) ... ok
+test_sniff_called_with_arp_filter_callback_and_no_store (test_arp_guard.TestSniffSetup) ... ok
+test_man_in_the_middle_scenario (test_arp_guard.TestSpoofingDetection) ... ok
+test_repeated_poisoning_warns_only_once (test_arp_guard.TestSpoofingDetection) ... ok
+test_same_ip_new_mac_warns_and_appends (test_arp_guard.TestSpoofingDetection) ... ok
+test_same_mac_for_different_ips_warns (test_arp_guard.TestSpoofingDetection) ... ok
+test_three_macs_for_one_ip (test_arp_guard.TestSpoofingDetection) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.003s
+
+OK

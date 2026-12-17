@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Secrets / key material (never commit these)
+*.pem
+*.key
+
+# Generated crypto artifacts
+*.enc
+*.dec
+symmetric_keys.txt
+/Hybrid-Encryption/to_decrypt/
+/Hybrid-Encryption/decrypted/
+
+# Local password-cracking inputs
+/Password-Cracking/passwd

@@ -1,0 +1,21 @@
+test_finds_word_in_dictionary (test_md5_bruteforce.TestCrack) ... ok
+test_first_and_last_words_of_dictionary (test_md5_bruteforce.TestCrack) ... ok
+test_word_not_in_dictionary_returns_none (test_md5_bruteforce.TestCrack) ... ok
+test_wrong_salt_fails (test_md5_bruteforce.TestCrack) ... ok
+test_empty_dictionary_returns_none (test_md5_bruteforce.TestEdgeCases) ... ok
+test_trailing_spaces_and_blank_lines_are_handled (test_md5_bruteforce.TestEdgeCases) ... ok
+test_empty_salt (test_md5_bruteforce.TestMd5Hash) ... ok
+test_matches_hashlib (test_md5_bruteforce.TestMd5Hash) ... ok
+test_salt_changes_the_hash (test_md5_bruteforce.TestMd5Hash) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK
+[FOUND] hash d502768c8892e41ca6dc8e36b9b7cdc0 (salt '9z') = 'letmein'
+[FOUND] hash 93feb812acf8db62d3eac0e8f0f3553d (salt 's1') = '123456'
+[FOUND] hash 07238ee80e3c1432b62259f2c58a4f4e (salt 's1') = 'andrew'
+[NOT FOUND] hash 681f423665170d86d608a511c89f0883 (salt 'Qw') is not in the dictionary
+[NOT FOUND] hash d502768c8892e41ca6dc8e36b9b7cdc0 (salt 'XX') is not in the dictionary
+[NOT FOUND] hash 94e959a482fb3820b91b28946117d11e (salt 'k9') is not in the dictionary
+[FOUND] hash 94e959a482fb3820b91b28946117d11e (salt 'k9') = 'hello'

@@ -1,0 +1,16 @@
+Scanning 163.5.3.41 (10 ports)...
+
+PORT    SERVICE   STATUS
+--------------------------
+21      FTP       closed
+22      SSH       closed
+23      Telnet    closed
+25      SMTP      closed
+53      DNS       closed
+80      HTTP      closed
+110     POP3      closed
+143     IMAP      closed
+443     HTTPS     closed
+3389    RDP       closed
+
+0 open, 10 closed

@@ -1,0 +1,10 @@
+123456
+password
+root
+toor
+admin
+letmein
+qwerty
+abc123
+monkey
+dragon
